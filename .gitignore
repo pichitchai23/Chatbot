@@ -1,0 +1,15 @@
+# ละเว้น Virtual Environment
+venv/
+env/
+
+# ละเว้นฐานข้อมูล Vector และเอกสารต้นฉบับ
+Database/
+data/
+
+# ละเว้นไฟล์ประวัติการใช้งาน
+log/
+
+# ละเว้นไฟล์แคชของ Python
+__pycache__/
+*.pyc
+.env
